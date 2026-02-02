@@ -1,6 +1,6 @@
 # 📧 Automated Email Assistant
 
-A smart email assistant that automatically reads incoming emails, 이해 their context, and drafts relevant replies to help users respond faster and more efficiently. This project demonstrates automated email reply generation using modern AI techniques and integrates with standard email services.
+A smart email assistant that automatically reads incoming emails,their context, and drafts relevant replies to help users respond faster and more efficiently. This project demonstrates automated email reply generation using modern AI techniques and integrates with standard email services.
 
 ---
 
